@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Family Golf</title>
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Serif+Text:ital@0;1&family=Mozilla+Headline:wght@200..700&family=New+Rocker&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="/css/home.css">
+  <link rel="stylesheet" href="/css/common.css">
+</head>
+
+<body>
+  <%- include("partials/nav") %>
+
+    <div id="cursor"></div>
+
+
+    <video autoplay muted loop>
+      <source src="/videos/Family_Golf_Website_Background_Video.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <div id="background"></div>
+
+    <section>
+      
+    <div id="quotes">
+        <h1>Swing Together Stay Connected</h1>
+        <br>
+        <h5>Golf is more than just a sport — </h5>
+        <p>it’s a journey of patience, precision, and persistence. Every swing is a chance to improve, every hole a new
+          challenge, and every day on the course an opportunity to grow. Whether you’re playing with family, friends, or
+          alone, the game teaches focus, resilience, and the value of enjoying the process as much as the result.</p>
+      </div>
+
+      <div class="hero-content">
+            <h1>Experience Golf, Reimagined</h1>
+            <p>From cutting-edge Toptracer technology to expert coaching for all ages, discover a better way to play and connect. Your family's next adventure starts here.</p>
+            <a href="#connect" class="cta-button">Book Your Slot</a>
+      </div>
+
+
+      <div id="moving_line">
+        Join us for family fun and golf adventures every weekend!
+        &nbsp;&nbsp;&nbsp;&nbsp;
+        Join us for family fun and golf adventures every weekend!
+      </div>
+
+
+      <div class="why-us-section">
+        <h2 class="section-title">Why Spend Your Day With Us?</h2>
+        <div class="features-container">
+
+            <div class="feature-item">
+                <i class="fas fa-satellite-dish feature-icon"></i>
+                <h3>Cutting-Edge Technology</h3>
+                <p>Our Toptracer Range technology transforms every shot into a learning opportunity and a fun game, providing an engaging experience for everyone.</p>
+            </div>
+
+            <div class="feature-item">
+                <i class="fas fa-users feature-icon"></i>
+                <h3>Fun for All Ages</h3>
+                <p>From our exciting adventure golf course to our welcoming atmosphere, we've created a space where families and friends can connect and create lasting memories.</p>
+            </div>
+
+            <div class="feature-item">
+                <i class="fas fa-graduation-cap feature-icon"></i>
+                <h3>Expert Coaching</h3>
+                <p>Our team of certified instructors is passionate about helping you succeed. We offer tailored lessons that focus on your goals, helping you improve with every swing.</p>
+            </div>
+
+        </div>
+      </div>
+
+<div id="connect"></div>
+      <div class="call-form-container">
+        <h2>Request a Call</h2>
+        <p>Leave your details and we’ll get back to you soon.</p>
+        <form id="call-form" novalidate>
+          <div class="form-group">
+            <label for="name"><i class="fas fa-user"></i> Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required maxlength="20">
+            <span class="error-message" id="name-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="phone"><i class="fas fa-phone"></i> Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required maxlength="10">
+            <span class="error-message" id="phone-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="time"><i class="fas fa-clock"></i> Preferred Call Time</label>
+            <input type="time" id="time" name="time" placeholder="e.g. 10:00 AM - 12:00 PM" maxlength="10">
+          </div>
+
+          <div class="form-group">
+            <label for="message"><i class="fas fa-comment"></i> Message (Optional)</label>
+            <textarea id="message" name="message" placeholder="Tell us more... (max 100 words)"
+              maxlength="100"></textarea>
+          </div>
+
+          <button type="submit">Request Call</button>
+        </form>
+      </div>
+
+      <div class="thank-you-container">
+        <div class="in">
+        <h2>Thank You!</h2>
+        <p>We've received your message and will reach you soon.</p>
+        </div>
+      </div>
+
+      
+
+    </section>
+
+
+
+    <%- include("partials/footer") %>
+
+      <script src="/js/home.js"></script>
+      <script src="/js/nav.js"></script>
+</body>
+
+</html>

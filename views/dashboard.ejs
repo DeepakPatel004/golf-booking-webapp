@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Serif+Text:ital@0;1&family=Mozilla+Headline:wght@200..700&family=New+Rocker&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+
+    <link rel = "stylesheet"  href = "/css/dashboard.css">
+</head>
+<body>
+
+    <header class="dashboard-header">
+        <h1>Call Requests Dashboard</h1>
+        <a  method="get" href="/admin/logout" class="logout-button">Logout</a>
+    </header>
+
+    <main class="dashboard-main">
+        <table>
+            <thead>
+                <tr>
+                    <th>Submission Time</th>
+                    <th>Name</th>
+                    <th>Phone Number</th>
+                    <th>Preferred Time</th>
+                    <th>Message</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <% if (results.length > 0) { %>
+                    <% results.forEach(item => { %>
+                        <tr>
+                            <td data-label="Timestamp"><%= new Date(item.submission_time).toLocaleString() %></td>
+                            <td data-label="Name"><%= item.name %></td>
+                            <td data-label="Phone"><%= item.contact_number %></td>
+                            <td data-label="Time"><%= item.time %></td>
+                            <td data-label="Message"><%= item.msg %></td>
+                            <td data-label="Action">
+                                <form action="/admin/delete/<%= item.uuid %>?_method=DELETE" method="POST" class="delete-form">
+                                    <button type="submit" class="delete-button">Mark as Done & Delete</button>
+                                </form>
+                            </td>
+                        </tr>
+                    <% }) %>
+                <% } else { %>
+                    <tr>
+                        <td colspan="6" class="no-requests">No pending requests.</td>
+                    </tr>
+                <% } %>
+            </tbody>
+        </table>
+    </main>
+    
+
+
+</body>
+</html>

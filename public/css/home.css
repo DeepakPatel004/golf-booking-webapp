@@ -1,0 +1,460 @@
+
+html,body{
+    cursor: none;
+}
+section {
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+video {
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -99;
+}
+
+#background {
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    z-index: -98;
+    background-color: black;
+    opacity: 0;
+}
+
+section #quotes {
+    position: relative;
+    padding: 4vh 5vw;
+    margin-top: 40vh;
+    height: 400px;
+    min-width: 350px;
+    width: 50%;
+    background: linear-gradient(135deg, rgba(30, 42, 36, 0.85), rgba(42, 93, 60, 0.2));
+    color: white;
+    border-radius: 15% 30%;
+    z-index: 1;
+    transition: all 0.2s ease-out;
+}
+
+section #quotes:hover::after {
+    content: '';
+    position: absolute;
+    width: 101%;
+    height: 101%;
+    left: -0.5%;
+    top: -0.5%;
+    z-index: -1;
+    opacity: 0.8;
+    border-radius: 15% 30%;
+}
+
+section #quotes:hover {
+    background: linear-gradient(135deg, rgba(24, 69, 46, 0.5), rgba(192, 172, 108, 0.5));
+    transform: scale(1.01);
+    transition: all 0.4s ease-out;
+}
+
+section #quotes h1 {
+    font-family: "DM Serif Text", serif;
+    font-size: 50px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+section #quotes h5 {
+    display: inline-block;
+    font-family: "Mozilla Headline", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+section #quotes p {
+    display: inline;
+    font-size: 20px;
+}
+
+#cursor {
+    position: fixed;
+    width: 8px;
+    height: 8px;
+    background-color: #ffd766;
+    border-radius: 50%;
+    z-index: 9999;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    transition: transform 0.2s ease-out;
+}
+
+#cursor::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 40px;
+    height: 40px;
+    border: 2px solid rgba(255, 215, 102, 0.5);
+    border-radius: 50%;
+    transition: all 0.3s ease-out;
+}
+
+section #moving_line {
+    margin-top: 20vh;
+    font-family: "New Rocker", system-ui;
+    font-size: 60px;
+    color: rgb(249, 255, 250);
+    text-shadow: -2px -2px 7px rgb(62, 40, 23);
+    animation: hr_move 18s linear 0s infinite normal;
+    width: 250%;
+}
+
+@keyframes hr_move {
+    0% {
+        transform: translateX(50%);
+    }
+
+    100% {
+        transform: translateX(-55%);
+    }
+}
+
+.call-form-container {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 215, 0, 0.2);
+    border-radius: 12px;
+    padding: 2rem;
+    max-width: 500px;
+    min-width: 350px;
+    width: 35vw;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    margin: 5vw auto;
+}
+
+.call-form-container h2 {
+    color: #ffd766;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.call-form-container p {
+    text-align: center;
+    color: #ccc;
+    font-size: 0.95rem;
+    margin-bottom: 2rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    color: #e5e5e5;
+    display: block;
+    margin-bottom: 0.4rem;
+    font-size: 0.9rem;
+}
+
+.form-group i {
+    color: #ffd766;
+    margin-right: 5px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 215, 0, 0.2);
+    background: rgba(28, 27, 27, 0.6);
+    color: #fff;
+    font-size: 0.95rem;
+    transition: border-color 0.3s ease;
+}
+
+.form-group textarea {
+    height: 100px;
+    resize: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #ffd766;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    background: #ffd766;
+    color: #000;
+    border: none;
+    padding: 0.9rem;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #ffcc33;
+}
+
+.thank-you-container {
+    display: none;
+    background-color: #2c2c2c86;
+    border: none;
+    border-radius: 6px;
+    text-align: center;
+    padding: 2.5px;
+    max-width: 480px;
+    margin: 50px auto;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+
+}
+
+.in {
+    position: relative;
+    background-color: rgb(22, 20, 20);
+    padding: 35px 30px;
+    width: 100%;
+    height: 100%;
+    border-radius: 6px;
+}
+
+.in::after {
+    content: "";
+    width: 150%;
+    height: 40%;
+    background-image: conic-gradient(#a6d379);
+    position: absolute;
+    animation: anime1 5s linear infinite;
+    z-index: -1;
+
+}
+
+@keyframes anime1 {
+    0% {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+
+    100% {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+
+.thank-you-container .in h2 {
+    color: #f3cd64;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+}
+
+.thank-you-container .in p {
+    color: #D3D3D3;
+    font-family: 'Lora', serif;
+    font-size: 1.05rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+
+
+.error-message {
+    color: #ff4d4d;
+    font-size: 0.85rem;
+    display: block;
+    margin-top: 5px;
+    height: 1em;
+}
+
+@media (max-width: 1024px) {
+    section #quotes {
+        width: 70%;
+        margin-top: 30vh;
+    }
+
+    .call-form-container {
+        width: 60vw;
+    }
+
+    section #quotes h1 {
+        font-size: 40px;
+    }
+
+    section #moving_line {
+        font-size: 45px;
+    }
+}
+
+@media (max-width: 768px) {
+    section #quotes {
+        width: 90%;
+        min-width: unset;
+        height: auto;
+        padding: 2rem;
+        margin-top: 25vh;
+        border-radius: 10% 20%;
+    }
+
+    .call-form-container {
+        width: 90vw;
+        min-width: unset;
+        padding: 1.5rem;
+        margin: 15vh auto;
+    }
+
+    section #quotes h1 {
+        font-size: 35px;
+    }
+
+    section #quotes h5,
+    section #quotes p {
+        font-size: 18px;
+    }
+
+    section #moving_line {
+        font-size: 30px;
+        margin-top: 15vh;
+    }
+
+    .thank-you-container {
+        width: 90%;
+    }
+
+    .thank-you-container h2 {
+        font-size: 2rem;
+    }
+}
+
+.hero-content {
+    position: relative;
+    color: white;
+    letter-spacing: 1px;
+    margin-top: 8rem;
+    margin-right: auto;
+    width: 60%;
+    font-size: 1.6rem;
+    transform: transformX(-30%);
+}
+
+.hero-content h1 {
+    margin: 0.5rem 0rem;
+    font-family: "Mozilla Headline", sans-serif;
+}
+
+.hero-content p {
+    font-size: 0.9em;
+    margin: 2rem 0rem;
+}
+
+.hero-content a {
+    text-decoration: none;
+    color: white;
+    padding: 0.8rem;
+    border-radius: 8px;
+    background-color: #ffcc33d8;
+    font-family: "Mozilla Headline", sans-serif;
+    font-size: 0.8em;
+}
+
+.hero-content a:hover {
+
+    background-color: #f1c959;
+
+}
+
+
+@media (max-width: 768px) {
+
+    .hero-content {
+        width: 80%;
+    }
+
+
+}
+
+.why-us-section {
+    margin-top: 4rem;
+    padding: 5rem 5%;
+    color: #e5e5e5;
+    text-align: center;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    color: #ffd766;
+    margin-bottom: 3rem;
+}
+
+.features-container {
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    
+}
+
+.feature-item {
+    flex: 1;
+    min-width: 280px;
+    max-width: 350px;
+    padding: 2rem;
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 215, 0, 0.1);
+    border-radius: 12px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.feature-item:hover {
+    background-color: rgba(0, 0, 0, 0.4);
+    transform: translateY(-5px);
+}
+
+.feature-icon {
+    font-size: 3rem;
+    color: #ffd766;
+    margin-bottom: 1.5rem;
+}
+
+.feature-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: #fff;
+    margin-bottom: 0.75rem;
+}
+
+.feature-item p {
+    font-family: 'Lora', serif;
+    line-height: 1.6;
+    color: #ccc;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 800px) {
+    .section-title {
+        font-size: 2.2rem;
+    }
+
+    .features-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    html,body{
+    cursor: default;}
+    
+    #cursor{
+        display: none;
+    }
+}

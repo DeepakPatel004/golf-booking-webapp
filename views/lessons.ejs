@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Family Golf</title>
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Serif+Text:ital@0;1&family=Mozilla+Headline:wght@200..700&family=New+Rocker&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="/css/lessons.css">
+  <link rel="stylesheet" href="/css/common.css">
+</head>
+<body>
+
+  <%- include("partials/nav") %>
+
+  <div class="body"></div>
+
+  <main>
+    <section class="hero" style="background-image: url('https://static.vecteezy.com/system/resources/previews/008/423/432/non_2x/golf-player-putting-golf-ball-into-hole-free-photo.jpg');">
+        <div class="hero-content">
+            <h1 class="hero-title">Unlock Your Potential with Our Expert Pros</h1>
+            <p class="hero-subtitle">Friendly, professional coaching for all ages and abilities.</p>
+        </div>
+    </section>
+
+    <div class="content-container">
+        <p class="intro-text">
+            Whether you're picking up a club for the first time or looking to shave strokes off your handicap, our team of certified professionals is here to help. We focus on fun, simple, and effective instruction in a relaxed environment to help you achieve your goals.
+        </p>
+
+        <h2 class="section-title">Our Coaching Programs</h2>
+        <div class="programs">
+            <div class="program-card">
+                
+                <h3>Junior Academy</h3>
+                <p>Fun, game-based learning for kids. We offer after-school programs, weekend clinics, and fun holiday camps.</p>
+            </div>
+            <div class="program-card">
+                
+                <h3>Beginner 'Get into Golf'</h3>
+                <p>Group classes for adults new to the game. We'll cover all the fundamentals, from grip to full swing.</p>
+            </div>
+            <div class="program-card">
+                
+                <h3>Private Lessons</h3>
+                <p>One-on-one instruction tailored to your specific goals, using Toptracer data for advanced analysis.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title">Meet Our Pros</h2>
+        <div class="pros">
+            <div class="pro-card">
+                <img src="images/user1_lesson.webp" alt="Photo of Jane Doe, Golf Professional">
+                <h3>Jane Doe</h3>
+                <p class="pro-title">PGA Head Professional</p>
+                <p class="pro-bio">With over 10 years of experience, Jane specializes in making golf fun and accessible for beginners and juniors.</p>
+            </div>
+            <div class="pro-card">
+                <img src="images/user2_lesson.jpg" alt="Photo of John Smith, Golf Professional">
+                <h3>John Smith</h3>
+                <p class="pro-title">Senior Teaching Professional</p>
+                <p class="pro-bio">John uses the latest Toptracer technology to provide in-depth swing analysis for experienced players.</p>
+            </div>
+        </div>
+        
+    </div>
+</main>
+
+
+
+
+  <%- include("partials/footer") %>
+
+  <script src="/js/nav.js"></script>
+
+
+</body>
+</html>

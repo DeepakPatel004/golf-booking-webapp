@@ -1,0 +1,152 @@
+
+.hero {
+    height: 50vh; 
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    margin-bottom: 4vh;
+    opacity: 0.9;
+}
+
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+
+.hero-content {
+    position: relative; 
+    padding: 0 1rem;
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7); 
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+
+.intro-text {
+    font-size: 1.2rem; 
+    text-align: center; 
+    margin-bottom: 3rem; 
+    color: #555; 
+    max-width: 800px; 
+    margin-left: auto; 
+    margin-right: auto; 
+    
+}
+
+
+
+.section-title {
+  
+    text-align: center;
+    font-size: 2.5rem;
+    color: #0A6847;
+    margin-top: 3.5rem;
+    margin-bottom: 2rem;
+    font-weight: 700;
+}
+
+
+.programs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.program-card {
+    background-color: #F6FBF4;
+    padding: 2rem;
+    margin: 1rem;
+    text-align: center;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    max-width: 400px;
+}
+
+.program-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+
+.program-card h3 {
+    font-size: 1.5rem;
+    color: #0A6847; 
+    margin-bottom: 0.5rem;
+}
+
+
+.pros{
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+}
+
+.pro-card {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    text-align: center;
+    max-width: 440px;
+}
+
+.pro-card img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%; 
+    object-fit: cover;
+    border: 5px solid #7ABA78;
+    margin-bottom: 1.5rem;
+}
+
+.pro-card h3 {
+    font-size: 1.7rem;
+    margin-bottom: 0.25rem;
+    color: #0A6847;
+}
+
+.pro-title {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+.pro-bio {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+
+.cta-container {
+    margin-top: 2rem;
+}
+
+
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 2rem;
+    }
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin login Page</title>
+
+    <link rel="stylesheet" href="/css/login.css">
+
+</head>
+
+<body>
+
+    <div class="form_container">
+        <h2> Admin Login Portal</h2>
+        <form action="/admin/login" method=post>
+            
+            <div class="form-group">
+                <lable for="username">
+                    Username
+                </lable>
+                <input type="text" id="username" name="username">
+            </div>
+
+            <div class="form-group">
+                <label for="password">Passowrd</label>
+                <input type="password" id="password" name="password">
+
+            </div>
+
+            <div class="error-message">
+                <%= error %>
+
+            </div>
+            <button type="Submit">Submit</button>
+        </form>
+    </div>
+
+
+
+
+
+
+
+
+</body>
+
+</html>

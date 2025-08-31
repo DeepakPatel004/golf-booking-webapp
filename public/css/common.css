@@ -1,0 +1,201 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body,
+html {
+position: relative;
+width: 100%;
+height: 100%;
+font-size: 100%;
+}
+
+.nav {
+    width: 100%;
+    height: 85px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(8px);
+    color: white;
+    z-index: 99;
+    display: flex;
+}
+
+.nav .menu {
+    display: none;
+}
+
+.nav div {
+    height: 100%;
+    width: 80%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-right:2rem;
+}
+
+.nav div h4 {
+    position: relative;
+    font-size: 1.2rem;
+}
+
+.nav div h4 a {
+    text-decoration: none;
+    color: white;
+}
+
+.nav div h4::after {
+    content: '';
+    position: absolute;
+    background: white;
+    height: 2px;
+    width: 0%;
+    bottom: -10px;
+    left: -2%;
+    transition: all 0.3s ease;
+}
+
+.nav div h4:hover::after {
+    width: 108%;
+}
+
+.nav div img {
+    margin-left: 3rem;
+    opacity: 0.8;
+    width: 70px;
+    height: 70px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+footer {
+    position: relative;
+    background: linear-gradient(#111010, #110404);
+    padding: 1.2rem 0 1rem;
+    color: #e5e5e5;
+    font-family: 'Segoe UI', sans-serif;
+    border-top: 1px solid rgba(46, 40, 10, 0.551);
+}
+
+.footer-container {
+    margin: 2%;
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.footer-container div {
+    width: 80%;
+}
+
+.footer-container h3 {
+    color: #ffd766;
+    margin-bottom: 0.8rem;
+    font-size: 1.1rem;
+}
+
+.footer-container p {
+    color: #cccccc;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+.footer-container a {
+    color: #cccccc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    display: block;
+    /* Makes links easier to click */
+    margin-bottom: 0.5rem;
+    /* Adds spacing between links */
+}
+
+.footer-container a:hover {
+    color: #ffd766;
+}
+
+.footer-social a {
+    margin-right: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.footer-social i {
+    height: 16px;
+    width: 16px;
+    color: #ffd766;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 0.85rem;
+    color: #777;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 1rem;
+}
+
+@media (max-width: 950px) {
+    html {
+        font-size: 94%;
+    }
+
+    .nav div {
+        display: none;
+    }
+
+    .nav {
+        height: 80px;
+        flex-direction: column;
+    }
+
+    .nav .menu {
+        display: block;
+        margin-left: 20px;
+        margin-top: 20px;
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+
+    .nav div {
+        position: fixed;
+        top: 80px;
+        left: -15rem;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        padding-left: 30px;
+        width: 15rem;
+        height: calc(100vh - 80px);
+        background: rgba(0, 0, 0, 0.67);
+        transition: all 0.3s ease-in 0s;
+    }
+
+    .nav div h4 {
+        padding-top: 60px;
+    }
+
+    .nav div img {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+    html {
+        font-size: 80%;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
